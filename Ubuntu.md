@@ -3,4 +3,6 @@
 * `df -h`   // Disk Space
 * `lsb_release -a`   // version ubuntu
 
+# Permision
+* `sudo chmod 777 folder`
 
