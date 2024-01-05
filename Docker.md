@@ -17,7 +17,6 @@
 
 # Remove
 
-* `docker rmi image_id`
-* `docker image prune -a -f`
+* `docker rm -vf $(docker ps -aq)`
+* `docker rmi -f $(docker images -aq)`
 * `docker volume prune -a -f`
-* `docker container prune`
