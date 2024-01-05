@@ -3,6 +3,7 @@
 * `docker ps`
 * `docker ps -a`
 * `docker images`
+* `docker volume ls`
 
 # Run
 * `docker-compose up`
@@ -13,7 +14,9 @@
 * `docker stop abcdef123456`
 * `docker stop $(docker ps -q)`
 
-# Remove Images
+# Remove
 
-* docker rmi image_id
-* docker rmi -f $(docker images -q)
+* `docker rmi image_id`
+* `docker image prune -a -f`
+* `docker volume prune -a -f`
+* `docker container prune`
