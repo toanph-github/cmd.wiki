@@ -1,11 +1,15 @@
 # Information
 
-`docker ps`    //show container run
-
-`docker ps -a`      //show all container run
+* `docker ps`
+* `docker ps -a`
+* `docker images`
 
 # Stop container
 
-`docker stop abcdef123456` 		// Stop by id
+* `docker stop abcdef123456`
+* `docker stop $(docker ps -q)`
 
-`docker stop $(docker ps -q)`		// Stop all
+# Remove Images
+
+* docker rmi image_id
+* docker rmi -f $(docker images -q)
