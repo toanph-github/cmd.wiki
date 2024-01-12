@@ -20,3 +20,11 @@
 * `docker rm -vf $(docker ps -aq)`
 * `docker rmi -f $(docker images -aq)`
 * `docker volume prune -a -f`
+
+# Install
+https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-1---enable-the-windows-subsystem-for-linux
+
+
+
+
+
