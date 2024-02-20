@@ -38,11 +38,17 @@ download https://drive.google.com/file/d/1dXRJ72S7PFdNbOwPlcgu4nk3p6thcoH_/view?
 
 ## Error
 
+`sudo chmod 666 /var/run/docker.sock`
+
 The steps to fix this are:
 
-sudo update-alternatives --config iptables
+`sudo update-alternatives --config iptables`
+
 Type number "1" and press Enter to select "iptables-legacy"
-sudo service docker start
+
+`sudo service docker start`
+
+
 
 
 
