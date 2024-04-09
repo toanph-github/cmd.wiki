@@ -7,3 +7,8 @@
 * `sudo chmod 777 folder`
 * `rm -r /Efy-csm/*`
 
+# WSL
+
+* wsl -l
+* wsl --unregister <DistroName>
+
