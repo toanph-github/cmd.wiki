@@ -10,5 +10,5 @@
 # WSL
 
 * wsl -l
-* wsl --unregister <DistroName>
+* wsl --unregister Ubuntu
 
