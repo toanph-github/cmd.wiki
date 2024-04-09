@@ -6,6 +6,7 @@
 # Permision
 * `sudo chmod 777 folder`
 * `rm -r /Efy-csm/*`
+* mkdir project
 
 # WSL
 
