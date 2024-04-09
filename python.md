@@ -14,3 +14,8 @@
 * sudo apt install python3.11 -y
 * python3.11 --version
 * sudo apt-get install python3.11-venv
+
+# Packet
+
+* pip install notebook
+* jupyter notebook
