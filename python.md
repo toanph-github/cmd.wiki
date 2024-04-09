@@ -1,5 +1,5 @@
 # venv
-* python -m venv myvenv
+* python3.11 -m venv myvenv
 * source myvenv/bin/activate (ubuntu)
 * cd myvenv\Scripts\activate (windown)
 
