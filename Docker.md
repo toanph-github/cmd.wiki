@@ -6,7 +6,7 @@
 * `docker volume ls`
 
 # Run
-* `sudo dockerd`
+* `sudo service docker start`
 * `docker-compose up`
 * `docker run -d --name my_container -p 8080:80 my_image`
 
